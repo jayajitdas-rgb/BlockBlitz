@@ -1,0 +1,6 @@
+{
+  "appId": "com.blockblitz.game",
+  "appName": "Block Blitz",
+  "webDir": "build",
+  "bundledWebRuntime": false
+}
